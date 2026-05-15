@@ -4,6 +4,7 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
@@ -36,8 +37,23 @@ export default {
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
         serif: ['Crimson Text', 'serif'],
+        gujarati: ['Noto Sans Gujarati', 'Shruti', 'sans-serif'],
+      },
+      animation: {
+        fadeInUp: 'fadeInUp 0.6s ease-out',
+        fadeIn: 'fadeIn 0.6s ease-out',
+      },
+      keyframes: {
+        fadeInUp: {
+          from: { opacity: '0', transform: 'translateY(20px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeIn: {
+          from: { opacity: '0' },
+          to: { opacity: '1' },
+        },
       },
     },
   },
-  plugins: [require('@tailwindcss/forms')],
+  plugins: [],
 }
